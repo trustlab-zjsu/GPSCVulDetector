@@ -66,7 +66,9 @@ python3 GPSCVulDetector.py --model CGE --lr 0.002 --dropout 0.2 --epochs 100 --b
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1109/TKDE.2021.3095196).
+The journal issue is dated 2023. Google Scholar exports the 2021 online publication year.
+
+[Published paper](https://doi.org/10.1109/TKDE.2021.3095196) · [Google Scholar](https://scholar.google.com/scholar?q=%22Combining+Graph+Neural+Networks+With+Expert+Knowledge+for+Smart+Contract+Vulnerability+Detection%22)
 
 ```bibtex
 @article{liu2023combining,
@@ -80,3 +82,21 @@ If you use this work, please cite the [paper](https://doi.org/10.1109/TKDE.2021.
   doi = {10.1109/TKDE.2021.3095196}
 }
 ```
+
+<details>
+<summary>Original Google Scholar BibTeX</summary>
+
+```bibtex
+@article{liu2021combining,
+  title={Combining graph neural networks with expert knowledge for smart contract vulnerability detection},
+  author={Liu, Zhenguang and Qian, Peng and Wang, Xiaoyang and Zhuang, Yuan and Qiu, Lin and Wang, Xun},
+  journal={IEEE Transactions on Knowledge and Data Engineering},
+  volume={35},
+  number={2},
+  pages={1296--1310},
+  year={2021},
+  publisher={IEEE}
+}
+```
+
+</details>
