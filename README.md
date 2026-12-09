@@ -2,21 +2,6 @@
 
 This repo is a python implementation of combining graph neural network with expert knowledge for smart contract vulnerability detection. 
 
-## Citation
-Please use this citation in your paper if you refer to our [paper](https://ieeexplore.ieee.org/abstract/document/9477066/) or code.
-```
-@article{liu2023combining,
-  title={Combining Graph Neural Networks With Expert Knowledge for Smart Contract Vulnerability Detection},
-  author={Liu, Zhenguang and Qian, Peng and Wang, Xiaoyang and Zhuang, Yuan and Qiu, Lin and Wang, Xun},
-  journal={IEEE Transactions on Knowledge \& Data Engineering},
-  volume={35},
-  number={02},
-  pages={1296--1310},
-  year={2023},
-  publisher={IEEE Computer Society}
-}
-``` 
-
 ## Requirements
 
 ### Required Packages
@@ -76,5 +61,22 @@ python3 GPSCVulDetector.py --model CGE --lr 0.002 --dropout 0.2 --epochs 100 --b
   journal={IEEE Access},
   year={2020},
   publisher={IEEE}
+}
+```
+
+## Citation
+
+If you use this work, please cite the [paper](https://doi.org/10.1109/TKDE.2021.3095196).
+
+```bibtex
+@article{liu2023combining,
+  title = {Combining Graph Neural Networks With Expert Knowledge for Smart Contract Vulnerability Detection},
+  author = {Liu, Zhenguang and Qian, Peng and Wang, Xiaoyang and Zhuang, Yuan and Qiu, Lin and Wang, Xun},
+  journal = {IEEE Transactions on Knowledge and Data Engineering},
+  year = {2023},
+  volume = {35},
+  number = {2},
+  pages = {1296--1310},
+  doi = {10.1109/TKDE.2021.3095196}
 }
 ```
